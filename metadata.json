@@ -1,0 +1,6 @@
+{
+  "name": "Montserrat Resident Chat",
+  "description": "An interactive digital companion and secure localized resident messaging portal for the Montserrat community. Features real-time AI resident conversations, help desk queries, and group-split expense tracking using MXCD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
